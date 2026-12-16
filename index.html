@@ -6,26 +6,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jdp</title>
 
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
-  <script src="./script.js"></script>
-  <img src="./pictures/car.png">
 </head>
 
 <body>
   <h1 class="dela-gothic-one-regular">Jdp</h1>
-  
-  <!-- cat pic  -->
-<div class = car-pic>
-<img src = "pictures/car.png" alt="cat">
-</div>
 
-  <!-- button display -->
-  <p id="bio">Frontend learner building a first portfolio site.</p>
-  <button id="changeText">button</button> 
+  <!-- navgation -->
+    <nav class="navigation">
+      <!-- star -->
+   <a href="about.html" class="nav-link">
+    <img src="pictures/star-animated.svg" class="nav-icon light-icon" alt="black star">
+    <img src="pictures/star-yellow.svg" class="nav-icon dark-icon" alt="yellow star">
+    <span>About me </span>
+<!-- projects -->
+   <a href="projects.html" class="nav-link">
+    <img src="pictures/fish.svg" class="nav-icon light-icon" alt="black fish">
+    <img src="pictures/fish-yellow.svg" class="nav-icon dark-icon" alt="yellow fish">
+    <span>projects </span>
+<!-- Contact -->
+   <a href="contact.html" class="nav-link">
+    <img src="pictures/smile.svg" class="nav-icon light-icon" alt="black smile">
+    <img src="pictures/smile-yellow.svg" class="nav-icon dark-icon" alt="yellow smile">
+    <span>Contact </span>
+    </a>
+  </nav>
 
  <!-- dark mode -->
   <div class = dark-theme>
@@ -38,6 +46,6 @@
 </label>
 </div>
 
-
+<script src="./script.js"></script>
 </body>
 </html>

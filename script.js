@@ -1,11 +1,6 @@
 
-// bio button 
-const bio = document.getElementById('bio');
-const button = document.getElementById('changeText');
 
-button.addEventListener('click', () => {
-  bio.textContent = 'Frontend learner who just wired up a working button.';
-});
+
 
 // swtich button
 const toggle = document.getElementById('squishToggle');
@@ -31,11 +26,3 @@ toggle.addEventListener('change', () => {
     modeType(isDark);
     localStorage.setItem(STORAGE_KEY, String(isDark));
 })
-
-
-const bio = document.getElementById('bio');
-const button = document.getElementById('changeText');
-
-button.addEventListener('click', () => {
-  bio.textContent = 'Frontend learner who just wired up a working button.';
-});
