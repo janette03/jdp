@@ -32,3 +32,10 @@ toggle.addEventListener('change', () => {
     localStorage.setItem(STORAGE_KEY, String(isDark));
 })
 
+
+const bio = document.getElementById('bio');
+const button = document.getElementById('changeText');
+
+button.addEventListener('click', () => {
+  bio.textContent = 'Frontend learner who just wired up a working button.';
+});
