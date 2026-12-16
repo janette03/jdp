@@ -1,0 +1,141 @@
+
+:root {
+  --bg-color: #efdd8d;
+  --text-color: #394f49;
+  --heading-color: #65743a;
+  --btn-bg: #210124;
+  --btn-text: #f4fdaf;
+  --track-off: #210124;
+  --track-on: #210124;
+  --thumb-bg: #efdd8d;
+}
+
+body.dark-mode {
+  --bg-color: #151413;
+  --text-color: #ebe2cf;
+  --heading-color: #ebe2cf;
+  --btn-bg: #6a621c;
+  --btn-text: #151413;
+  --track-off: #151413;
+  --track-on: #6a621c;
+  --thumb-bg: #151413;
+}
+body {
+  font-family: "Dela Gothic One", sans-serif;
+  max-width: 40rem;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  transition: background-color .3s ease, color .3s ease;
+}
+
+h1,h2 {
+    font-family: "Dela Gothic One", sans-serif;
+  color: var(--heading-color);
+  transition: color .3s ease;
+}
+
+.car-pic img{
+    width: 100px;
+    height: auto;
+    display: block;
+    object-fit: contain
+}
+
+.dark-theme{
+    position: fixed;
+    top: 1.5rem;
+    right: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    z-index: 10;
+}
+.dark-theme h2{
+    margin: 0;
+    font-size: 1rem;
+}
+
+button {
+  font-family: "Dela Gothic One", sans-serif;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  cursor: pointer;
+  transition: background-color .25s ease, color .25s ease;
+}
+
+.squish-switch {
+  display: inline-block;
+  cursor: pointer;
+  user-select: none;
+  
+
+}
+
+/* Hide default checkbox while keeping keyboard accessibility */
+.squish-switch input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Switch Track */
+.track {
+  display: flex;
+  align-items: center;
+  width: 68px;
+  height: 36px;
+  padding: 4px;
+  background-color: var(--track-off);
+  border-radius: 999px;
+  transition: background-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+/* Movable Thumb */
+.thumb {
+  width: 28px;
+  height: 28px;
+  background-color: var(--thumb-bg);
+  border-radius: 999px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  /* Bouncy spring transition */
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), width 0.2s ease;
+}
+
+/* Squish down while holding click/tap */
+.squish-switch:active .thumb {
+  width: 36px;
+  transform: scaleY(0.85);
+}
+
+/* Checked State */
+.squish-switch input:checked + .track {
+  background-color: var(--track-on);
+}
+
+.squish-switch input:checked + .track .thumb {
+  transform: translateX(32px);
+}
+
+/* Keep thumb anchored to the right when squishing in the checked state */
+.squish-switch:active input:checked + .track .thumb {
+  transform: translateX(24px) scaleY(0.85);
+}
+
+/* JavaScript-triggered stretch keyframes */
+.thumb.squishing {
+  animation: jellySquish 0.10s ease-in;
+}
+
+@keyframes jellySquish {
+  0%   { scale: 1 1; }
+  35%  { scale: 1.35 0.72; } /* Stretch horizontally, flatten vertically */
+  70%  { scale: 0.88 1.15; } /* Rebound vertically */
+  100% { scale: 1 1; }
+}
