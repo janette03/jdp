@@ -4,15 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
-    <style>
-        body{
-            background-color: #efdd8d;
-        }
-        </style>
+
+    <!-- fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
+    <!-- shared css file  -->
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <h1>Contact Me</h1>
-    <p> &lt; Home</p>
+    <!-- going back to homepage  -->
+    <a href="index.html" class="nav-link">
+
+    <img src="pictures/arrow-left-animated.svg" class="nav-icon light-icon" alt="black star">
+    <img src="pictures/arrow-left-yellow.svg" class="nav-icon dark-icon" alt="yellow star">
+    <span>Home</span>
+    </a>
+
+     <!-- dark mode -->
+  <div class = dark-theme>
+    <h2> Dark Mode</h2>
+    <label class="squish-switch">
+        <input type="checkbox" id="squishToggle" aria-label = "Toggle dark mode" />
+        <span class="track">
+            <span class="thumb"></span>
+  </span>
+</label>
+</div>
+
+<script src="./script.js"></script>
     
 </body>
 </html>
